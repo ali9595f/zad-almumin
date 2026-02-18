@@ -1,0 +1,9 @@
+{
+  "name": "زاد المؤمن",
+  "short_name": "زاد",
+  "start_url": "index.html",
+  "display": "standalone",
+  "background_color": "#0F3D3E",
+  "theme_color": "#0F3D3E",
+  "icons": []
+}
